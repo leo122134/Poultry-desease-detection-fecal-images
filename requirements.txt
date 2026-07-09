@@ -1,0 +1,12 @@
+streamlit
+tensorflow
+opencv-python
+numpy
+pandas
+matplotlib
+plotly
+Pillow
+google-generativeai
+requests
+scikit-image
+reportlab
